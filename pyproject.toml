@@ -41,9 +41,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ethanplusai/harvey"
-Issues = "https://github.com/ethanplusai/harvey/issues"
-Changelog = "https://github.com/ethanplusai/harvey/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/iamwaris/Joki"
+Issues = "https://github.com/iamwaris/Joki/issues"
+Changelog = "https://github.com/iamwaris/Joki/blob/main/FORK.md"
+Upstream = "https://github.com/ethanplusai/harvey"
 
 [project.scripts]
 harvey = "harvey.cli:main"

@@ -311,7 +311,7 @@ def _local_junk(domain: str, name: str = "") -> bool:
 # the settings table: a given city is looked up once, ever.
 
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-GEOCODE_UA = "Harvey/0.1 (open-source sales agent; github.com/ethanplusai/harvey)"
+GEOCODE_UA = "Harvey/0.1 (open-source sales agent; github.com/iamwaris/Joki)"
 
 
 async def geocode_city(state, city: str, radius_km: int = 40,
@@ -1189,7 +1189,7 @@ class OpenStreetMap(DiscoveryProvider):
         # would make a throttled run look exactly like a market with no
         # businesses in it.
         headers = {"User-Agent": "Harvey/0.1 (open-source sales agent; "
-                                 "github.com/ethanplusai/harvey)"}
+                                 "github.com/iamwaris/Joki)"}
         r = None
         for i, endpoint in enumerate(self.ENDPOINTS):
             if i:

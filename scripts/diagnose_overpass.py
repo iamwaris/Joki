@@ -70,7 +70,7 @@ QUERY = "[out:json][timeout:10];node(1);out;"
 COVERAGE = ("[out:json][timeout:25];"
             "node[amenity=cafe](around:1000,39.7392,-104.9903);out count;")
 HEADERS = {"User-Agent": "Harvey/0.1 diagnostics (one-off mirror probe; "
-                         "github.com/ethanplusai/harvey)"}
+                         "github.com/iamwaris/Joki)"}
 
 
 def resolve(host):

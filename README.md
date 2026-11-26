@@ -119,8 +119,8 @@ Profiling and outbox draining ride along on **every** cycle regardless, because 
 ### Easiest: let Claude set it up
 
 ```bash
-git clone https://github.com/ethanplusai/harvey.git
-cd harvey
+git clone https://github.com/iamwaris/Joki.git
+cd Joki
 claude
 ```
 
@@ -160,8 +160,8 @@ above on macOS or Windows. On a remote Linux host, reach the dashboard through
 an SSH tunnel rather than exposing its port to the network.
 
 ```bash
-git clone https://github.com/ethanplusai/harvey.git
-cd harvey
+git clone https://github.com/iamwaris/Joki.git
+cd Joki
 
 # Create the credentials file only if you do not already have one.
 test -e .env || cp .env.example .env

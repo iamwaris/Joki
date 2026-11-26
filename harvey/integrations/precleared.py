@@ -341,7 +341,7 @@ class PreclearedClient:
             payload["recipient_name"] = name
         headers = {
             "Content-Type": "application/json",
-            "User-Agent": "harvey (+https://github.com/ethanplusai/harvey)",
+            "User-Agent": "harvey (+https://github.com/iamwaris/Joki)",
         }
         if self.api_key:
             if not re.fullmatch(r"[!-~]+", self.api_key):
